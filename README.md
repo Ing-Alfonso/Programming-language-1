@@ -1,2 +1,16 @@
-# Programming-language-1
-This is my first code for the Programming Language 1 course in my Software Engineering degree.
+#include <stdio.h>
+
+int main()
+{
+    int num; 
+    printf("Escribe tu edad:\n"); 
+    scanf("%d", &num);
+    
+   if(num >= 18)
+        printf("Eres mayor de edad");
+        
+  if(num < 18)
+        printf("Eres menor de edad");
+        
+  return 0;
+}
